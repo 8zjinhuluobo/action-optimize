@@ -55,6 +55,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Move v1.1.0 tag to built commit
+        run: |
+          git tag -f v1.1.0 "$GITHUB_SHA"
+          git push --force origin refs/tags/v1.1.0
       - uses: actions/download-artifact@v4
         with:
           path: dist
