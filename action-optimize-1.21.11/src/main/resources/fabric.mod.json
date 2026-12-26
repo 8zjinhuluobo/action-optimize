@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "action-optimize",
+  "version": "${version}",
+  "name": "Action Optimize",
+  "description": "Client-side action and limb animation enhancement with an Epic-Fight-style pelvis bridge.",
+  "authors": [
+    "8z不死金胡萝卜"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.actionopt.ActionOptimizeClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "actionopt.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
